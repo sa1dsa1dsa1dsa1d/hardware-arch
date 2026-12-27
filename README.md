@@ -33,4 +33,4 @@
 - 📚 [Репозиторий преподавателя](https://gitflic.ru/project/mathros/mfua)
 - 🎥 [Яндекс Телемост](https://telemost.yandex.ru/j/52672798941166)
 
-<p align="center"><sub><em>Материалы взяты с разрешения автора из <a href="https://github.com/Nikrolzz/Architecture">Nikrolzz/Architecture</a>.</em></sub></p>
+
